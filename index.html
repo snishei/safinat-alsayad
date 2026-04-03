@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سفينة الصياد</title>
+
+<style>
+body {margin:0;font-family:Arial;background:#071a2c;color:white;}
+header {background:url('https://images.unsplash.com/photo-1553621042-f6e147245754') center/cover;height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;}
+header h1 {font-size:50px;background:rgba(0,0,0,0.7);padding:20px;}
+section {padding:40px;text-align:center;}
+.menu {display:flex;flex-wrap:wrap;justify-content:center;}
+.card {background:#0f2e4d;margin:15px;padding:20px;width:250px;border-radius:10px;}
+button {background:gold;border:none;padding:10px;cursor:pointer;}
+footer {background:black;padding:20px;text-align:center;}
+</style>
+
+<script>
+function order(item){
+let phone="972593643954";
+let msg="مرحبا، أريد طلب: "+item;
+window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(msg));
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>مطعم سفينة الصياد 🐟</h1>
+</header>
+
+<section>
+<h2>أفخم المأكولات البحرية</h2>
+<p>طازجة يومياً</p>
+</section>
+
+<section>
+<h2>المنيو</h2>
+
+<div class="menu">
+
+<div class="card">
+<h3>سمك مشوي</h3>
+<button onclick="order('سمك مشوي')">اطلب</button>
+</div>
+
+<div class="card">
+<h3>جمبري</h3>
+<button onclick="order('جمبري')">اطلب</button>
+</div>
+
+<div class="card">
+<h3>سلمون</h3>
+<button onclick="order('سلمون')">اطلب</button>
+</div>
+
+</div>
+
+</section>
+
+<section>
+<h2>تواصل معنا</h2>
+<p>📞 0593643954</p>
+<p>📍 نابلس</p>
+</section>
+
+<footer>
+<p>© سفينة الصياد</p>
+</footer>
+
+</body>
+</html>
